@@ -547,7 +547,7 @@ class RustAnalyzer(SolidLanguageServer):
                 "lru": {"capacity": None, "query": {"capacities": {}}},
                 "notifications": {"cargoTomlNotFound": True},
                 "numThreads": None,
-                "procMacro": {"attributes": {"enable": True}, "enable": True, "ignored": {}, "server": None},
+                "procMacro": {"attributes": {"enable": True}, "enable": True, "ignored": { "napi-derive": ["napi"] }, "server": None},
                 "references": {"excludeImports": False},
                 "rust": {"analyzerTargetDir": None},
                 "rustc": {"source": None},
